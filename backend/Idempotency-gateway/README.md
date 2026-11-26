@@ -6,7 +6,7 @@ A fault-tolerant idempotency middleware layer designed for payment processing ba
 ### Overview
 The gateway operates as an inline validation and concurrency control proxy before payment execution. It combines in-memory atomic locking for low-latency in-flight deduplication with a thread-safe ConcurrentHashMap for caching successful transaction records.
 
-<img width="6625" height="5019" alt="deepseek_mermaid_20261124_91f036" src="https://github.com/user-attachments/assets/49baf40b-deb2-41cd-bbaa-c8a4cdb972b9" />
+<img width="6326" height="5920" alt="deepseek_mermaid_20261126_10f474" src="https://github.com/user-attachments/assets/aacd7cf1-6105-4fce-b6b7-c66d5bc76914" />
 
 
 ## 2. Key Design Decisions & Engineering Trade-offs
